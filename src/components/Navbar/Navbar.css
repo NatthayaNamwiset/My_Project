@@ -1,0 +1,137 @@
+:root{
+ --main-bg-color:#fdfdfd ;
+ --card-color:#ffffff;
+ --topic-font-color:#151515;
+ --font-color:#333333;
+ --hover-font-color:#fdfdfd ;
+ --hover-button-color:#151515;
+ --button-color:#d59514;
+}
+
+body{
+    background-color: var(--main-bg-color);
+    color: var(--font-color);
+}
+
+.navbar, nav{
+    display: flex;
+    justify-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+}
+
+.navbar{
+    background-color: rgba(255, 192, 203, 0.377);
+}
+
+nav{
+    padding: 10px 40px;
+
+}
+
+
+.nav-left, .nav-right{
+    display: flex;
+    justify-content: center ; /*เเนวนอน*/
+    align-items: center;
+    gap: 25px;
+    font-size: 20px;
+   
+}
+
+.nav-left li, .nav-right li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.nav-link{
+    transition: color 0.3s ease;
+    text-decoration: none;
+    color: var(--font-color);
+}
+
+.nav-link:hover{
+    color: var(--button-color);
+}
+
+.nav-link .active {
+  text-decoration: none !important;
+}
+
+.search-bar {
+  width: 40px; /* เริ่มต้นให้เล็ก เห็นแค่ไอคอน */
+  height: 40px;
+  background-color: transparent;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* ไอคอนอยู่ด้านขวา */
+  overflow: hidden; /* ซ่อนสิ่งที่เกิน */
+  transition: width 0.4s ease, background-color 0.3s ease;
+}
+
+.search-bar:hover{
+    width: 140px; /* ค่อยๆ ขยายออก */
+    background-color: var(--button-color);
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  padding: 0 10px;
+  flex: 1;
+  width: 50px;
+  font-size: 16px;
+  margin-left: 15px;
+  background-color: transparent;
+}
+
+.search-bar input::placeholder {
+  color: var(--card-color);
+}
+
+.search-bar button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+
+h2{
+    font-size: 30px;
+}
+
+.nav-right button{
+    background: none;
+    border: none;
+    border-radius:50px ;
+    cursor: pointer;
+}
+
+.nav-right .icon,
+.nav-right .icon-search{
+    font-size: 35px;
+    transition: color 0.3s ease;
+}
+
+.nav-right .icon:hover, .logo:hover{
+    color: var(--button-color);
+}
+
+.cart-count{
+    width: 22px;
+    height: 22px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    font-size: 14px;
+    margin-top: -35px;
+    margin-left: -55px;
+}
+
+

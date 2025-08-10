@@ -1,0 +1,20 @@
+import React from 'react'
+import './Popular.css'
+import data_product from '../Assets/data'
+import Item from '../UI/Item/Item'
+
+
+const Popular = () => {
+  return (
+    <div className='popular' id='best-seller'>
+        <h1>Best Seller</h1>
+        <div className="popular-item">
+            {data_product.map((item,i)=>{
+                return <Item key={i} id={item.id} name={item.name} image={item.image} material={item.material} price={item.price}/>
+            })}
+        </div>
+    </div>
+  )
+}
+
+export default Popular

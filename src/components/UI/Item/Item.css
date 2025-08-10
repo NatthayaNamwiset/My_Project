@@ -1,0 +1,44 @@
+
+.item{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.item img{
+    width: 300px;
+    height: 320px; /* ปรับตามต้องการ */
+    object-fit: cover; /* ตัดภาพให้พอดีกับกรอบ */
+    max-width: 100%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 5px;
+}
+
+.describe{
+    margin-top: 5px;
+    margin-bottom: 10px;
+
+}
+
+.item-name{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+p{
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+.item-price{
+    font-size: 16px;
+    color: #686868;
+}
+
+.item img:hover{
+    transform: scale(1.05);
+    transition: 0.6s;
+}  
+
